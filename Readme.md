@@ -1,6 +1,3 @@
-Perfect! I’ve gone through your notebook `sales.ipynb`. Here’s a **summary of what your project does**:
-
----
 
 # 📘 Project Name
 
@@ -53,7 +50,7 @@ This project analyzes a retail sales dataset (`bigmart_data.csv`) and builds a m
 1. Clone the repo
 
 ```bash
-git clone https://github.com/yourusername/bigmart-sales.git
+git clone  https://github.com/Sajun28/BigMart-Sales-Analysis-Prediction.git
 ```
 
 2. Go into the project directory
@@ -71,7 +68,7 @@ pip install -r requirements.txt
 4. Run the notebook
 
 ```bash
-jupyter notebook sales.ipynb
+jupyter sales.ipynb
 ```
 
 ---
